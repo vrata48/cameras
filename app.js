@@ -57,13 +57,13 @@ $('lt').innerHTML=`<b>${esc(m.nazev)}</b> ${esc(x.popis||l)}. ${esc(x.autor)}, $
 const big=new Image();big.onload=()=>{if(t==tah){im.src=big.src;$('ls').textContent=''}};big.onerror=()=>{if(t==tah)$('ls').textContent='Větší verze se nenačetla, tohle je zmenšená.'};
 big.src=`https://commons.wikimedia.org/wiki/Special:FilePath/${n}?width=1920`;
 const jen=Object.keys(m.fotky).length<2;$('lp').hidden=$('ln').hidden=jen;
-if(!$('lup').open)$('lup').showModal()};
+if(!$('lup').open){$('lup').showModal();$('lx').focus()}};
 const krok=d=>{const k=VW.map(w=>w[0]).filter(v=>lm.fotky[v]);lupa(lm,k[(k.indexOf(lv)+d+k.length)%k.length])};
 document.addEventListener('click',e=>{const b=e.target.closest('.zv');if(b)lupa(by[b.dataset.m],b.dataset.v)});
 $('lp').onclick=()=>krok(-1);$('ln').onclick=()=>krok(1);$('lx').onclick=()=>$('lup').close();
 $('lup').onclick=e=>{if(e.target==$('lup')||e.target.className=='lf')$('lup').close()};
 $('lup').onkeydown=e=>{if(e.key=='ArrowLeft')krok(-1);if(e.key=='ArrowRight')krok(1)};
-$('lup').onclose=()=>{tah++;$('li').removeAttribute('src')};
+$('lup').onclose=()=>{if($('lup').open)return;tah++;$('li').removeAttribute('src')};
 const F={fuji:m=>m.znacka=='Fujifilm',canon:m=>m.znacka=='Canon',hv:hvezda,kol:m=>m.kolecka.cas&&m.kolecka.kompenzace,ev:m=>m.kolecka.kompenzace,iso:m=>m.kolecka.iso!='ne',dis:m=>m.vyklapeni=='nahoru',stab:m=>m.stabilizace,ut:m=>m.utesneni,hl:m=>m.hledacek,ff:m=>m.snimac=='full frame',cena:m=>m.cena&&m.cena<=15000,mal:m=>m.sirka<=ref.sirka+1&&m.vyska<=ref.vyska+1,vym:m=>!m.pevny_objektiv,pev:m=>m.pevny_objektiv};
 const nz=s=>s.toLowerCase().replace(/mark/g,'mk').replace(/[\s-]/g,'').replace('mk2','mkii').replace('mk3','mkiii');
 const run=()=>{const pr=[...document.querySelectorAll('[data-f][aria-pressed=true]')],on=pr.map(b=>F[b.dataset.f]),q=nz($('q').value),n=pr.filter(b=>b.closest('.more')).length;
