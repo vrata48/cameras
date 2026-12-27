@@ -58,3 +58,8 @@ dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-
 footer{margin-top:40px;padding-block:28px 40px!important;font-size:15px;color:var(--mut)}footer p+p{margin-top:8px}
 @media(max-width:820px){.cols{grid-template-columns:1fr}.ph{grid-template-columns:1fr 1fr}.ph>:first-child{grid-column:1/-1}}
 @media(max-width:560px){.name img,.ni{width:48px;height:33px}.name button{gap:8px;font-size:16px;white-space:normal;width:150px}.name{padding-right:4px}}
+.zv{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+#lup{background:#0d0d0e;color:#f1f0ee;flex-direction:column}#lup[open]{display:flex}
+.lf{flex:1;min-height:0;display:grid;place-items:center;padding:10px;cursor:zoom-out}#li{width:100%;height:100%;object-fit:contain;min-height:0;cursor:default}
+.lb{padding:10px max(16px,2.5vw) 16px;font-size:15px}.lb p{max-width:none}.lb div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.lb button{font-weight:600;font-size:16px;min-height:44px;padding:0 14px;border:1.5px solid #f1f0ee;background:none;border-radius:4px}#lx{margin-left:auto}
+#ls{color:#a9a8ad;min-height:1.5em}

@@ -23,7 +23,7 @@ const stab=m=>m.stabilizace?`<span class="ib">${cz(m.stabilizace)} EV</span>`:an
 const C=[['Model',m=>m.i],['Porovnat, moje',m=>-hvezda(m)],['Cena v bazaru',m=>m.cena||9e9,cena],['Velikost zepředu',m=>plocha(m),m=>{const p=plocha(m);return p?sg(p)+' %':'<span class="n">stejná</span>'}],['Hmotnost',m=>m.hmotnost,m=>cz(m.hmotnost)+' g'],['Displej',m=>ODK[m.vyklapeni],m=>`<span class="${m.vyklapeni=='nahoru'?'y':'n'}">${esc(m.vyklapeni)}</span>`],['Čas',m=>-m.kolecka.cas,m=>an(m.kolecka.cas)],['Kompenzace',m=>-m.kolecka.kompenzace,m=>an(m.kolecka.kompenzace)],['ISO',m=>['ano','v kolečku času','ne'].indexOf(m.kolecka.iso),iso],['Stabilizace',m=>-m.stabilizace,stab],['Snímač',m=>-['APS-C','full frame','střední formát'].indexOf(m.snimac),m=>`${esc(m.snimac)} <small>${cz(m.mpx)} Mpx</small>`],['Hledáček',m=>m.hledacek?0:1,m=>m.hledacek?esc(m.hledacek.split(',')[0]):an(0)],['Utěsnění',m=>-m.utesneni,m=>an(m.utesneni)],['Rok',m=>-m.rok,m=>m.rok]];
 $('hd').innerHTML=C.map((c,i)=>`<th scope="col" class="${i?'':'name'}"><button data-c="${i}">${c[0]}</button></th>`).join('');
 const VW=[['shora','Shora'],['zepredu','Zepředu'],['zezadu','Zezadu']];
-const pic=(m,[v,l])=>{const x=m.fotky[v];if(!x)return`<div class="none">${l}: volnou fotku jsem nenašel</div>`;const p=esc(x.popis||l);return`<figure><img loading="lazy" src="${esc(x.soubor)}" alt="${esc(m.nazev)}, ${p.toLowerCase()}"><figcaption>${p}. ${x.pozn?esc(x.pozn)+' ':''}<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(x.commons.replace(/ /g,'_'))}">${esc(x.autor)}</a>, ${esc(x.licence)}</figcaption></figure>`};
+const pic=(m,[v,l])=>{const x=m.fotky[v];if(!x)return`<div class="none">${l}: volnou fotku jsem nenašel</div>`;const p=esc(x.popis||l);return`<figure><button class="zv" data-m="${esc(m.id)}" data-v="${v}" aria-label="Zvětšit: ${esc(m.nazev)}, ${p.toLowerCase()}"><img loading="lazy" src="${esc(x.soubor)}" alt="${esc(m.nazev)}, ${p.toLowerCase()}"></button><figcaption>${p}. ${x.pozn?esc(x.pozn)+' ':''}<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(x.commons.replace(/ /g,'_'))}">${esc(x.autor)}</a>, ${esc(x.licence)}</figcaption></figure>`};
 const df=(a,b,u)=>{const x=Math.round((a-b)*10)/10;return x?sg(x)+' '+u:'stejně'};
 const ROZ=[['Šířka','sirka','mm'],['Výška','vyska','mm'],['Hloubka','hloubka','mm'],['Hmotnost','hmotnost','g']];
 const size=m=>{const H=Math.max(m.vyska,ref.vyska)+2,x2=Math.max(m.sirka,ref.sirka)+24,s=sklo(m),W=x2+Math.max(m.hloubka+(s?s[1]:0),ref.hloubka)+3,b=(c,x,w,h)=>`<rect class="${c}" x="${x}" y="${H-h}" width="${w}" height="${h}" rx="4"/>`;
@@ -49,6 +49,21 @@ $('cmp').innerHTML=`<table class="ct" style="--n:${sel.length}"><tbody><tr class
 <div class="ov"><h3>Velikost ve stejném měřítku</h3><svg viewBox="0 0 ${W} ${H+13}" role="img" aria-label="Obrysy těl přes sebe">${sel.map((m,i)=>[[1,m.sirka],[x2,m.hloubka]].map(([x,w])=>`<rect class="c${i}" x="${x}" y="${H-m.vyska}" width="${w}" height="${m.vyska}" rx="4"/>`).join('')).join('')}<text x="1" y="${H+11}">zepředu</text><text x="${x2}" y="${H+11}">z boku</text></svg><p>${sel.map((m,i)=>`<span><i class="k${i}"></i>${esc(m.nazev)}</span>`).join('')}</p></div>
 <table class="ct" style="--n:${sel.length}"><tbody>${rows.map(([l,f])=>{const v=sel.map(f),dif=l!='Shrnutí'&&new Set(v).size>1;return lab(l)+`<tr class="val${dif?' dif':''}">${v.map(x=>`<td>${x}</td>`).join('')}</tr>`}).join('')}</tbody></table>`};
 $('bg').onclick=()=>{cmp();$('dlg').showModal();$('dlg').scrollTop=0};$('dx').onclick=()=>$('dlg').close();
+// zvětšená fotka: hned ukáže místní soubor a pak ho nahradí větší verzí z Wikimedia Commons
+let lm=null,lv='',tah=0;
+const lupa=(m,v)=>{lm=m;lv=v;const x=m.fotky[v],n=encodeURIComponent(x.commons.replace(/ /g,'_')),im=$('li'),l=VW.find(w=>w[0]==v)[1],t=++tah;
+im.src=x.soubor;im.alt=`${m.nazev}, ${(x.popis||l).toLowerCase()}`;$('ls').textContent='Načítám větší verzi…';
+$('lt').innerHTML=`<b>${esc(m.nazev)}</b> ${esc(x.popis||l)}. ${esc(x.autor)}, ${esc(x.licence)}. <a href="https://commons.wikimedia.org/wiki/Special:FilePath/${n}" target="_blank" rel="noopener">Plná velikost</a>, <a href="https://commons.wikimedia.org/wiki/File:${n}" target="_blank" rel="noopener">stránka na Commons</a>`;
+const big=new Image();big.onload=()=>{if(t==tah){im.src=big.src;$('ls').textContent=''}};big.onerror=()=>{if(t==tah)$('ls').textContent='Větší verze se nenačetla, tohle je zmenšená.'};
+big.src=`https://commons.wikimedia.org/wiki/Special:FilePath/${n}?width=1920`;
+const jen=Object.keys(m.fotky).length<2;$('lp').hidden=$('ln').hidden=jen;
+if(!$('lup').open)$('lup').showModal()};
+const krok=d=>{const k=VW.map(w=>w[0]).filter(v=>lm.fotky[v]);lupa(lm,k[(k.indexOf(lv)+d+k.length)%k.length])};
+document.addEventListener('click',e=>{const b=e.target.closest('.zv');if(b)lupa(by[b.dataset.m],b.dataset.v)});
+$('lp').onclick=()=>krok(-1);$('ln').onclick=()=>krok(1);$('lx').onclick=()=>$('lup').close();
+$('lup').onclick=e=>{if(e.target==$('lup')||e.target.className=='lf')$('lup').close()};
+$('lup').onkeydown=e=>{if(e.key=='ArrowLeft')krok(-1);if(e.key=='ArrowRight')krok(1)};
+$('lup').onclose=()=>{tah++;$('li').removeAttribute('src')};
 const F={fuji:m=>m.znacka=='Fujifilm',canon:m=>m.znacka=='Canon',hv:hvezda,kol:m=>m.kolecka.cas&&m.kolecka.kompenzace,ev:m=>m.kolecka.kompenzace,iso:m=>m.kolecka.iso!='ne',dis:m=>m.vyklapeni=='nahoru',stab:m=>m.stabilizace,ut:m=>m.utesneni,hl:m=>m.hledacek,ff:m=>m.snimac=='full frame',cena:m=>m.cena&&m.cena<=15000,mal:m=>m.sirka<=ref.sirka+1&&m.vyska<=ref.vyska+1,vym:m=>!m.pevny_objektiv,pev:m=>m.pevny_objektiv};
 const nz=s=>s.toLowerCase().replace(/mark/g,'mk').replace(/[\s-]/g,'').replace('mk2','mkii').replace('mk3','mkiii');
 const run=()=>{const pr=[...document.querySelectorAll('[data-f][aria-pressed=true]')],on=pr.map(b=>F[b.dataset.f]),q=nz($('q').value),n=pr.filter(b=>b.closest('.more')).length;
