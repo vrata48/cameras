@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Foťáky Fujifilm a Canon</title>
+<meta name="claude:search" content="Databáze a srovnávač 80 fotoaparátů Fujifilm a Canon v češtině. Tabulka s filtry, fotky shora, zepředu a zezadu, rozměry v měřítku, kolečka, displej, stabilizace a ceny z bazarů. Až čtyři modely jde postavit vedle sebe a oblíbené označit hvězdičkou. Katalog a průvodce výběrem fotoaparátu.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="wrap"><h1>Foťáky Fujifilm a Canon</h1>
+<p>Zaškrtni až čtyři modely a postav je vedle sebe. Klepnutí na název rozbalí fotky, rozměry a nabídky.</p></header>
+<main class="wrap">
+<div class="fil" role="group" aria-label="Výběr">
+<button data-g="z" data-f="fuji" aria-pressed="false">Fujifilm</button><button data-g="z" data-f="canon" aria-pressed="false">Canon</button><button data-f="hv" aria-pressed="false">★ Moje</button>
+<input id="q" type="search" placeholder="Najít model" aria-label="Najít model"></div>
+<details class="more"><summary>Filtry<span id="fn"></span></summary>
+<div class="fil" role="group" aria-label="Filtry"><button data-f="kol" aria-pressed="false">Kolečko času i kompenzace</button><button data-f="ev" aria-pressed="false">Kolečko kompenzace</button><button data-f="iso" aria-pressed="false">Kolečko ISO</button><button data-f="dis" aria-pressed="false">Displej nahoru</button><button data-f="stab" aria-pressed="false">Stabilizace</button><button data-f="ut" aria-pressed="false">Utěsněné</button><button data-f="hl" aria-pressed="false">Hledáček</button><button data-f="ff" aria-pressed="false">Full frame</button><button data-f="cena" aria-pressed="false">Do 15 000 Kč</button><button data-g="o" data-f="vym" aria-pressed="false">Výměnný objektiv</button><button data-g="o" data-f="pev" aria-pressed="false">Pevný objektiv</button><button data-f="mal" aria-pressed="false">Ne větší než <span class="rn"></span></button></div></details>
+<p class="ref"><label for="ref">Velikost porovnávat proti</label> <select id="ref"></select></p>
+<p class="cnt" id="cnt" aria-live="polite">Načítám…</p>
+<div class="scroll"><table class="main"><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table></div>
+</main>
+<div class="bar" id="bar" hidden><span id="bn"></span><button id="bg">Porovnat</button><button id="bx">Zrušit výběr</button></div>
+<dialog id="dlg" aria-label="Porovnání"><div class="dh"><h2>Porovnání</h2><button id="dx">Zavřít</button></div><div id="cmp"></div></dialog>
+<footer class="wrap"><p>Cena je nejnižší nalezená za kus aspoň v dobrém stavu z obchodů se zárukou: u Fujifilmu MPB, Megapixel, Fujifoto a BazarFoto k 25. 12. 2026, u Canonu jen MPB k 27. 12. 2026, přepočet 24,46 Kč za euro. „Od“ znamená, že stav kusu neznám.</p>
+<p>Hloubka a hmotnost výměnných těl jsou bez objektivu, hmotnost s baterií. Údaje jsou ze stránek výrobců, Wikipedie a recenzí, část jen z jednoho zdroje. Před koupí si důležité parametry ověř.</p>
+<p>U Canonu jsou bezzrcadlovky EOS M a EOS R a zrcadlovka 7D Mark II. Chybí těla určená hlavně na video (R50 V, R6 V, R5 C) a ostatní zrcadlovky.</p>
+<p>Hvězdičky se ukládají jen v tomto prohlížeči. Trvale se model označí v souboru data/fotaky.json. Fotky jsou z Wikimedia Commons, zmenšené nebo oříznuté, autor a licence jsou u každé.</p></footer>
+<script src="app.js"></script>
+</body></html>

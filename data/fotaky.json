@@ -1,0 +1,6011 @@
+[
+ {
+  "id": "xpro1",
+  "znacka": "Fujifilm",
+  "nazev": "X-Pro1",
+  "rada": "pro",
+  "rok": 2012,
+  "stav": "",
+  "poznamka": "První bezzrcadlovka Fujifilmu. Hybridní hledáček v rohu, ale pomalé ostření a bez Classic Chrome.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR Pro",
+  "hledacek": "hybridní",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 139.5,
+  "vyska": 81.8,
+  "hloubka": 42.5,
+  "hmotnost": 450,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 10,
+  "simulace_pozn": "",
+  "cena": 10739,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-pro-1",
+   "kusu": 15,
+   "ceny": [
+    [
+     "jako nový",
+     14041
+    ],
+    [
+     "výborný",
+     14041
+    ],
+    [
+     "dobrý",
+     10739
+    ],
+    [
+     "používaný",
+     9516
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xpro1-t.jpg",
+    "commons": "130128 Fujifilm X-Pro1 003.jpg",
+    "autor": "Nienetwiler",
+    "licence": "CC BY-SA 3.0"
+   },
+   "zepredu": {
+    "soubor": "img/xpro1-f.jpg",
+    "commons": "130128 Fujifilm X-Pro1 001.jpg",
+    "autor": "Nienetwiler",
+    "licence": "CC BY-SA 3.0"
+   },
+   "zezadu": {
+    "soubor": "img/xpro1-b.jpg",
+    "commons": "130128 Fujifilm X-Pro1 002.jpg",
+    "autor": "Nienetwiler",
+    "licence": "CC BY-SA 3.0"
+   }
+  }
+ },
+ {
+  "id": "xpro2",
+  "znacka": "Fujifilm",
+  "nazev": "X-Pro2",
+  "rada": "pro",
+  "rok": 2016,
+  "stav": "",
+  "poznamka": "ISO se nastavuje v okénku kolečka času.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "v kolečku času"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "X-Processor Pro",
+  "hledacek": "hybridní",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 140.5,
+  "vyska": 82.8,
+  "hloubka": 45.9,
+  "hmotnost": 495,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 15,
+  "simulace_pozn": "",
+  "cena": 21502,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-pro-2",
+   "kusu": 44,
+   "ceny": [
+    [
+     "výborný",
+     22603
+    ],
+    [
+     "dobrý",
+     21502
+    ],
+    [
+     "používaný",
+     17466
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xpro2-t.jpg",
+    "commons": "Fujifilm X-Pro2 graphite edition Sep 11 2017b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Šikmo shora."
+   },
+   "zepredu": {
+    "soubor": "img/xpro2-f.jpg",
+    "commons": "Xpro2 Front.jpg",
+    "autor": "Adryan R. Villanueva",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xpro2-b.jpg",
+    "commons": "Xpro2 Back.jpg",
+    "autor": "Adryan R. Villanueva",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xpro3",
+  "znacka": "Fujifilm",
+  "nazev": "X-Pro3",
+  "rada": "pro",
+  "rok": 2019,
+  "stav": "",
+  "poznamka": "Displej je zavřený a vzadu je jen malé okénko s nastavením.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "v kolečku času"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "hybridní",
+  "displej": "skrytý, vyklápí se dolů, dotykový",
+  "vyklapeni": "dolů",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 140.5,
+  "vyska": 82.8,
+  "hloubka": 46.1,
+  "hmotnost": 497,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 17,
+  "simulace_pozn": "",
+  "cena": 32990,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-pro-3",
+   "kusu": 6,
+   "ceny": [
+    [
+     "výborný",
+     33734
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Megapixel, verze Dura Silver",
+    32990,
+    "https://www.megapixel.cz/fujifilm-x-pro3-ds-telo-bazar"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xpro3-t.jpg",
+    "commons": "Fujifilm X-Pro3 26 oct 2019c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xpro3-b.jpg",
+    "commons": "Fujifilm X-Pro3 26 oct 2019d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xpro3-f.jpg",
+    "commons": "Fujifilm X-Pro3 with Fujinon XF 23mm F2 R WR (49919914837).jpg",
+    "autor": "Henry Söderlund",
+    "licence": "CC BY 2.0"
+   }
+  }
+ },
+ {
+  "id": "xe1",
+  "znacka": "Fujifilm",
+  "nazev": "X-E1",
+  "rada": "xe",
+  "rok": 2012,
+  "stav": "",
+  "poznamka": "Nejlevnější cesta k oběma kolečkům. Ploché tělo, zepředu velké jako X100VI. Ostří pomalu.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR Pro",
+  "hledacek": "elektronický",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 129,
+  "vyska": 75,
+  "hloubka": 38,
+  "hmotnost": 350,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 10,
+  "simulace_pozn": "",
+  "cena": 7559,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-e1",
+   "kusu": 10,
+   "ceny": [
+    [
+     "výborný",
+     8415
+    ],
+    [
+     "dobrý",
+     7559
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xe1-t.jpg",
+    "commons": "Fujifilm-X-E1-top.jpg",
+    "autor": "Atorero",
+    "licence": "CC BY-SA 3.0"
+   },
+   "zepredu": {
+    "soubor": "img/xe1-f.jpg",
+    "commons": "Fujifilm X-E1 camera body without lens, exposing APS-C sized 16 megapixel sensor.jpg",
+    "autor": "jeremyclarke",
+    "licence": "CC BY 3.0"
+   },
+   "zezadu": {
+    "soubor": "img/xe1-b.jpg",
+    "commons": "Fujifilm-X-E1-back.jpg",
+    "autor": "Atorero",
+    "licence": "CC BY-SA 3.0"
+   }
+  }
+ },
+ {
+  "id": "xe2",
+  "znacka": "Fujifilm",
+  "nazev": "X-E2",
+  "rada": "xe",
+  "rok": 2013,
+  "stav": "",
+  "poznamka": "Rychlejší ostření než X-E1, jinak stejné ploché tělo.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "elektronický",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 129,
+  "vyska": 74.9,
+  "hloubka": 37.2,
+  "hmotnost": 350,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "Classic Chrome vyžaduje firmware 3.00 nebo novější.",
+  "cena": 10739,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-e2",
+   "kusu": 11,
+   "ceny": [
+    [
+     "výborný",
+     11351
+    ],
+    [
+     "dobrý",
+     10739
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xe2-f.jpg",
+    "commons": "Fuji X-E2.jpg",
+    "autor": "Scott Hill",
+    "licence": "CC BY 2.0"
+   }
+  }
+ },
+ {
+  "id": "xe2s",
+  "znacka": "Fujifilm",
+  "nazev": "X-E2S",
+  "rada": "xe",
+  "rok": 2016,
+  "stav": "",
+  "poznamka": "Drobné vylepšení X-E2.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "elektronický",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 129,
+  "vyska": 74.9,
+  "hloubka": 37.2,
+  "hmotnost": 350,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 11473,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-e2s",
+   "kusu": 6,
+   "ceny": [
+    [
+     "výborný",
+     13063
+    ],
+    [
+     "dobrý",
+     11473
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xe2s-f.jpg",
+    "commons": "Fujifilm X-E2S front-left 2016 China P&E.jpg",
+    "autor": "Morio",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xe3",
+  "znacka": "Fujifilm",
+  "nazev": "X-E3",
+  "rada": "xe",
+  "rok": 2017,
+  "stav": "",
+  "poznamka": "Menší než X100VI v šířce i výšce, novější snímač a joystick.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "X-Processor Pro",
+  "hledacek": "elektronický",
+  "displej": "pevný, dotykový",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 121.3,
+  "vyska": 73.9,
+  "hloubka": 42.7,
+  "hmotnost": 337,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 15,
+  "simulace_pozn": "",
+  "cena": 15754,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-e3",
+   "kusu": 10,
+   "ceny": [
+    [
+     "výborný",
+     15754
+    ],
+    [
+     "používaný",
+     11717
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xe3-t.jpg",
+    "commons": "Fujifilm X-E3 09 Oct 2017c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Detail koleček."
+   },
+   "zepredu": {
+    "soubor": "img/xe3-f.jpg",
+    "commons": "Fujifilm X-E3 09 Oct 2017a.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xe4",
+  "znacka": "Fujifilm",
+  "nazev": "X-E4",
+  "rada": "xe",
+  "rok": 2021,
+  "stav": "",
+  "poznamka": "Nejplošší z řady, bez gripu.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "výklopný o 180°, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 121.3,
+  "vyska": 72.9,
+  "hloubka": 32.7,
+  "hmotnost": 364,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 18,
+  "simulace_pozn": "",
+  "cena": 18812,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-e4",
+   "kusu": 19,
+   "ceny": [
+    [
+     "jako nový",
+     23826
+    ],
+    [
+     "výborný",
+     22359
+    ],
+    [
+     "dobrý",
+     18812
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xe4-t.jpg",
+    "commons": "Fujifilm X-E4 28 Feb 2021e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xe4-f.jpg",
+    "commons": "Fujifilm X-E4 28 Feb 2021d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xe4-b.jpg",
+    "commons": "Fujifilm X-E4 28 Feb 2021f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xe5",
+  "znacka": "Fujifilm",
+  "nazev": "X-E5",
+  "rada": "xe",
+  "rok": 2025,
+  "stav": "",
+  "poznamka": "Tvarem nejblíž X100VI, ale s výměnným objektivem a stabilizací.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 7,
+  "snimac": "APS-C",
+  "mpx": 40,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "výklopný o 180°, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 124.9,
+  "vyska": 72.9,
+  "hloubka": 39.1,
+  "hmotnost": 445,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 27129,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-e5",
+   "kusu": 23,
+   "ceny": [
+    [
+     "jako nový",
+     31287
+    ],
+    [
+     "výborný",
+     30064
+    ],
+    [
+     "dobrý",
+     27129
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Megapixel, od",
+    29990,
+    "https://www.megapixel.cz/fujifilm-x-e5-telo-bazar-5193736620"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xe5-t.jpg",
+    "commons": "Fujifilm X-E5 4 jul 2025f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/xe5-f.jpg",
+    "commons": "Fujifilm X-E5 4 jul 2025e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/xe5-b.jpg",
+    "commons": "Fujifilm X-E5 4 jul 2025g.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "xm1",
+  "znacka": "Fujifilm",
+  "nazev": "X-M1",
+  "rada": "xm",
+  "rok": 2013,
+  "stav": "",
+  "poznamka": "Malé tělo s voličem režimů, bez hledáčku.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "",
+  "displej": "výklopný",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 117,
+  "vyska": 67,
+  "hloubka": 39,
+  "hmotnost": 330,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 5,
+  "simulace_pozn": "",
+  "cena": 6825,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-m1",
+   "kusu": 31,
+   "ceny": [
+    [
+     "výborný",
+     8293
+    ],
+    [
+     "dobrý",
+     6825
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xm1-f.jpg",
+    "commons": "X-M1.jpg",
+    "autor": "Kārlis Dambrāns",
+    "licence": "CC BY 2.0"
+   }
+  }
+ },
+ {
+  "id": "xm5",
+  "znacka": "Fujifilm",
+  "nazev": "X-M5",
+  "rada": "xm",
+  "rok": 2024,
+  "stav": "",
+  "poznamka": "Velikostí skoro X70, ale místo času a kompenzace má volič režimů a filmové simulace.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 5",
+  "hledacek": "",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 111.9,
+  "vyska": 66.6,
+  "hloubka": 38,
+  "hmotnost": 355,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 17833,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-m5",
+   "kusu": 11,
+   "ceny": [
+    [
+     "jako nový",
+     19545
+    ],
+    [
+     "výborný",
+     19056
+    ],
+    [
+     "dobrý",
+     17833
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xm5-t.jpg",
+    "commons": "Fujifilm X-M5 18 oct 2024h.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/xm5-f.jpg",
+    "commons": "Fujifilm X-M5 18 oct 2024g.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/xm5-b.jpg",
+    "commons": "Fujifilm X-M5 18 oct 2024i.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "xa1",
+  "znacka": "Fujifilm",
+  "nazev": "X-A1",
+  "rada": "xa",
+  "rok": 2013,
+  "stav": "",
+  "poznamka": "Základní model s voličem režimů.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "",
+  "displej": "výklopný",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 117,
+  "vyska": 67,
+  "hloubka": 39,
+  "hmotnost": 330,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 5,
+  "simulace_pozn": "",
+  "cena": 6703,
+  "cena_pozn": "od",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-a1",
+   "kusu": 3,
+   "ceny": [
+    [
+     "stav neuveden",
+     6703
+    ],
+    [
+     "nejdražší kus",
+     8660
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {}
+ },
+ {
+  "id": "xa2",
+  "znacka": "Fujifilm",
+  "nazev": "X-A2",
+  "rada": "xa",
+  "rok": 2015,
+  "stav": "",
+  "poznamka": "X-A1 s displejem na selfie.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "",
+  "displej": "výklopný o 180°",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 117,
+  "vyska": 67,
+  "hloubka": 40,
+  "hmotnost": 350,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 6,
+  "simulace_pozn": "",
+  "cena": 7437,
+  "cena_pozn": "od",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-a2",
+   "kusu": 5,
+   "ceny": [
+    [
+     "stav neuveden",
+     7437
+    ],
+    [
+     "nejdražší kus",
+     7926
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xa2-f.jpg",
+    "commons": "Fujifilm X-A2 20160417.jpg",
+    "autor": "Focus35mm",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xa3",
+  "znacka": "Fujifilm",
+  "nazev": "X-A3",
+  "rada": "xa",
+  "rok": 2016,
+  "stav": "",
+  "poznamka": "Základní model s voličem režimů.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "EXR II",
+  "hledacek": "",
+  "displej": "výklopný o 180°, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.9,
+  "vyska": 66.9,
+  "hloubka": 40.4,
+  "hmotnost": 339,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 8537,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-a3",
+   "kusu": 1,
+   "ceny": [
+    [
+     "stav neuveden",
+     8537
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xa3-f.jpg",
+    "commons": "Fujifilm X-A3 20161113a.jpg",
+    "autor": "Focus35mm",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xa10",
+  "znacka": "Fujifilm",
+  "nazev": "X-A10",
+  "rada": "xa",
+  "rok": 2016,
+  "stav": "",
+  "poznamka": "Zjednodušená X-A3.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "",
+  "displej": "výklopný o 180°",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.9,
+  "vyska": 67.4,
+  "hloubka": 40.4,
+  "hmotnost": 331,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 6,
+  "simulace_pozn": "",
+  "cena": 0,
+  "cena_pozn": "",
+  "mpb": null,
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {}
+ },
+ {
+  "id": "xa20",
+  "znacka": "Fujifilm",
+  "nazev": "X-A20",
+  "rada": "xa",
+  "rok": 2017,
+  "stav": "",
+  "poznamka": "X-A10 s dotykovým displejem, prodávala se jen někde.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "",
+  "displej": "výklopný o 180°, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.9,
+  "vyska": 67.4,
+  "hloubka": 40.4,
+  "hmotnost": 348,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 6,
+  "simulace_pozn": "",
+  "cena": 0,
+  "cena_pozn": "",
+  "mpb": null,
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {}
+ },
+ {
+  "id": "xa5",
+  "znacka": "Fujifilm",
+  "nazev": "X-A5",
+  "rada": "xa",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "Základní model s voličem režimů.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "",
+  "hledacek": "",
+  "displej": "výklopný o 180°, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.9,
+  "vyska": 67.7,
+  "hloubka": 40.4,
+  "hmotnost": 361,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 8590,
+  "cena_pozn": "s objektivem",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-a5",
+   "kusu": 3,
+   "ceny": [
+    [
+     "stav neuveden",
+     4379
+    ],
+    [
+     "nejdražší kus",
+     9760
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "BazarFoto, výborný stav, s XC 15-45 mm",
+    8590,
+    "https://www.bazarfoto.cz/?menu=seznam&kategorie=Bezzrcadlovky"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xa5-t.jpg",
+    "commons": "Fujifilm X-A5 8 Jun 2018e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xa5-f.jpg",
+    "commons": "Fujifilm X-A5 8 Jun 2018a.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xa5-b.jpg",
+    "commons": "Fujifilm X-A5 17 feb 2018c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xa7",
+  "znacka": "Fujifilm",
+  "nazev": "X-A7",
+  "rada": "xa",
+  "rok": 2019,
+  "stav": "",
+  "poznamka": "Poslední z řady, velký otočný displej.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "",
+  "hledacek": "",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 119,
+  "vyska": 67.7,
+  "hloubka": 41.1,
+  "hmotnost": 320,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 8293,
+  "cena_pozn": "od",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-a7",
+   "kusu": 2,
+   "ceny": [
+    [
+     "stav neuveden",
+     8293
+    ],
+    [
+     "nejdražší kus",
+     11228
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xa7-t.jpg",
+    "commons": "Fujifilm X-A7 26 oct 2019d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xa7-f.jpg",
+    "commons": "Fujifilm X-A7 26 oct 2019a.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xa7-b.jpg",
+    "commons": "Fujifilm X-A7 26 oct 2019e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt1",
+  "znacka": "Fujifilm",
+  "nazev": "X-T1",
+  "rada": "xt",
+  "rok": 2014,
+  "stav": "",
+  "poznamka": "První X-T. Všechna tři kolečka a utěsněné tělo.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ano"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "elektronický",
+  "displej": "výklopný",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 129,
+  "vyska": 89.8,
+  "hloubka": 46.7,
+  "hmotnost": 440,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "Classic Chrome vyžaduje firmware 3.00 nebo novější.",
+  "cena": 8415,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t1",
+   "kusu": 45,
+   "ceny": [
+    [
+     "jako nový",
+     10372
+    ],
+    [
+     "výborný",
+     8904
+    ],
+    [
+     "dobrý",
+     8415
+    ],
+    [
+     "používaný",
+     7926
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xt1-f.jpg",
+    "commons": "Fujifilm X-T1 (14009917653).jpg",
+    "autor": "Kurt Bauschardt",
+    "licence": "CC BY-SA 2.0"
+   }
+  }
+ },
+ {
+  "id": "xt2",
+  "znacka": "Fujifilm",
+  "nazev": "X-T2",
+  "rada": "xt",
+  "rok": 2016,
+  "stav": "",
+  "poznamka": "Ovládání stejné jako X-T3, asi o 4 000 Kč levnější, ale starší snímač.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ano"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "X-Processor Pro",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 132.5,
+  "vyska": 91.8,
+  "hloubka": 49.2,
+  "hmotnost": 507,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 15,
+  "simulace_pozn": "",
+  "cena": 11106,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t2",
+   "kusu": 28,
+   "ceny": [
+    [
+     "výborný",
+     12818
+    ],
+    [
+     "dobrý",
+     11106
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt2-t.jpg",
+    "commons": "Fujifilm X-T2 20160716c.jpg",
+    "autor": "Focus35mm",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt2-f.jpg",
+    "commons": "Fujifilm X-T2 20160716e.jpg",
+    "autor": "Focus35mm",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt2-b.jpg",
+    "commons": "Fujifilm X-T2 20160716d.jpg",
+    "autor": "Focus35mm",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt3",
+  "znacka": "Fujifilm",
+  "nazev": "X-T3",
+  "rada": "xt",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "Všechna tři kolečka, žádný vyskakovací blesk, utěsněné tělo.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ano"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 132.5,
+  "vyska": 92.8,
+  "hloubka": 58.8,
+  "hmotnost": 539,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 16,
+  "simulace_pozn": "",
+  "cena": 15020,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t3",
+   "kusu": 65,
+   "ceny": [
+    [
+     "výborný",
+     18200
+    ],
+    [
+     "dobrý",
+     15020
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Fujifoto, používaný, plně funkční",
+    15990,
+    "https://www.fujifoto.cz/outlet-vyprodej/"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt3-t.jpg",
+    "commons": "2019 02 Fuji X-T3 and 18-55 plan view from above.jpg",
+    "autor": "Takeaway",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt3-f.jpg",
+    "commons": "2019 02 Fuji X-T3 plan view front.jpg",
+    "autor": "Takeaway",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt3-b.jpg",
+    "commons": "Fujifilm X-T3 7 sep 2018d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt4",
+  "znacka": "Fujifilm",
+  "nazev": "X-T4",
+  "rada": "xt",
+  "rok": 2020,
+  "stav": "",
+  "poznamka": "Nejlevnější tělo, které má kolečka i stabilizaci.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ano"
+  },
+  "stabilizace": 6.5,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 134.6,
+  "vyska": 92.8,
+  "hloubka": 63.8,
+  "hmotnost": 607,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 18,
+  "simulace_pozn": "",
+  "cena": 19990,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t4",
+   "kusu": 34,
+   "ceny": [
+    [
+     "jako nový",
+     29330
+    ],
+    [
+     "výborný",
+     27129
+    ],
+    [
+     "dobrý",
+     21992
+    ],
+    [
+     "používaný",
+     20524
+    ],
+    [
+     "hodně používaný",
+     15631
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Megapixel",
+    19990,
+    "https://www.megapixel.cz/fujifilm-x-t4-telo-cerny-bazar-6203583041"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt4-t.jpg",
+    "commons": "Fujifilm X-T4 29 apr 2020e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt4-f.jpg",
+    "commons": "Fujifilm X-T4 29 apr 2020d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt4-b.jpg",
+    "commons": "Fujifilm X-T4 29 apr 2020f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt5",
+  "znacka": "Fujifilm",
+  "nazev": "X-T5",
+  "rada": "xt",
+  "rok": 2022,
+  "stav": "",
+  "poznamka": "Menší a lehčí než X-T4, se 40 Mpx.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ano"
+  },
+  "stabilizace": 7,
+  "snimac": "APS-C",
+  "mpx": 40,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 129.5,
+  "vyska": 91,
+  "hloubka": 63.8,
+  "hmotnost": 557,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "Reala Ace vyžaduje novější firmware.",
+  "cena": 29990,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t5",
+   "kusu": 107,
+   "ceny": [
+    [
+     "jako nový",
+     35446
+    ],
+    [
+     "výborný",
+     33489
+    ],
+    [
+     "dobrý",
+     32266
+    ],
+    [
+     "používaný",
+     28841
+    ],
+    [
+     "hodně používaný",
+     24927
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Fujifoto, dobrý stav, ošoupaný lak",
+    29990,
+    "https://www.fujifoto.cz/outlet-vyprodej/"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt5-t.jpg",
+    "commons": "Fujifilm X-T5 4 nov 2022e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt5-f.jpg",
+    "commons": "Fujifilm X-T5 4 nov 2022d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt5-b.jpg",
+    "commons": "Fujifilm X-T5 4 nov 2022f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt6",
+  "znacka": "Fujifilm",
+  "nazev": "X-T6",
+  "rada": "xt",
+  "rok": 2026,
+  "stav": "",
+  "poznamka": "Novinka z prosince 2026, lepší ostření a stabilizace.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ano"
+  },
+  "stabilizace": 8,
+  "snimac": "APS-C",
+  "mpx": 40,
+  "procesor": "X-Processor 6",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 129.5,
+  "vyska": 91,
+  "hloubka": 62.9,
+  "hmotnost": 578,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Forte Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 21,
+  "simulace_pozn": "",
+  "cena": 50890,
+  "cena_pozn": "rozbalený",
+  "mpb": null,
+  "obchody": [
+   [
+    "Fujifoto, rozbalený kus",
+    50890,
+    "https://www.fujifoto.cz/outlet-vyprodej/"
+   ],
+   [
+    "Megapixel, nový",
+    51490,
+    "https://www.megapixel.cz/fujifilm-x-t6-telo"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt6-t.jpg",
+    "commons": "Fujifilm X-T6 5 dec 2026d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt6-f.jpg",
+    "commons": "Fujifilm X-T6 5 dec 2026c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt6-b.jpg",
+    "commons": "Fujifilm X-T6 5 dec 2026h.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt10",
+  "znacka": "Fujifilm",
+  "nazev": "X-T10",
+  "rada": "xtt",
+  "rok": 2015,
+  "stav": "",
+  "poznamka": "Obě kolečka levně, ale starší snímač a pomalejší ostření.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "elektronický",
+  "displej": "výklopný",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 118.4,
+  "vyska": 82.8,
+  "hloubka": 40.8,
+  "hmotnost": 381,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 9149,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t10",
+   "kusu": 22,
+   "ceny": [
+    [
+     "výborný",
+     9760
+    ],
+    [
+     "dobrý",
+     9149
+    ],
+    [
+     "používaný",
+     8415
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt10-t.jpg",
+    "commons": "Fujifilm X T10 Top View (188032941).jpeg",
+    "autor": "Math",
+    "licence": "CC BY-SA 3.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt10-f.jpg",
+    "commons": "Fujifilm X-T10 (Unsplash).jpg",
+    "autor": "Math (builtbymath)",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/xt10-b.jpg",
+    "commons": "Viewfinderexample.jpg",
+    "autor": "Lynxano",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Červený roh je z detailu hledáčku v původní fotce."
+   }
+  }
+ },
+ {
+  "id": "xt20",
+  "znacka": "Fujifilm",
+  "nazev": "X-T20",
+  "rada": "xtt",
+  "rok": 2017,
+  "stav": "",
+  "poznamka": "Znatelně novější snímač a ostření než X-T10 zhruba za 2 500 Kč navíc.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "X-Processor Pro",
+  "hledacek": "elektronický",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 118.4,
+  "vyska": 82.8,
+  "hloubka": 41.4,
+  "hmotnost": 383,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 15,
+  "simulace_pozn": "",
+  "cena": 11717,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t20",
+   "kusu": 42,
+   "ceny": [
+    [
+     "výborný",
+     12451
+    ],
+    [
+     "dobrý",
+     11717
+    ],
+    [
+     "používaný",
+     10250
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xt20-f.jpg",
+    "commons": "Fujifilm X-T20.jpg",
+    "autor": "Hurk87",
+    "licence": "CC BY 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt30",
+  "znacka": "Fujifilm",
+  "nazev": "X-T30",
+  "rada": "xtt",
+  "rok": 2019,
+  "stav": "",
+  "poznamka": "Skoro stejná jako X-T30 II.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 118.4,
+  "vyska": 82.8,
+  "hloubka": 46.8,
+  "hmotnost": 383,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 16,
+  "simulace_pozn": "",
+  "cena": 13430,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t30",
+   "kusu": 22,
+   "ceny": [
+    [
+     "výborný",
+     15387
+    ],
+    [
+     "dobrý",
+     13430
+    ],
+    [
+     "používaný",
+     11595
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt30-t.jpg",
+    "commons": "Fujifilm X-T30 27 Mar 2019d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt30-f.jpg",
+    "commons": "Fujifilm X-T30 27 Mar 2019e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt30-b.jpg",
+    "commons": "Fujifilm X-T30 27 Mar 2019f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt30ii",
+  "znacka": "Fujifilm",
+  "nazev": "X-T30 II",
+  "rada": "xtt",
+  "rok": 2021,
+  "stav": "",
+  "poznamka": "Nejnovější malé X-T s 18 simulacemi.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 118.4,
+  "vyska": 82.8,
+  "hloubka": 46.8,
+  "hmotnost": 378,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 18,
+  "simulace_pozn": "",
+  "cena": 17344,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t30-ii",
+   "kusu": 23,
+   "ceny": [
+    [
+     "jako nový",
+     19179
+    ],
+    [
+     "výborný",
+     18445
+    ],
+    [
+     "dobrý",
+     17344
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt30ii-t.jpg",
+    "commons": "Fujifilm X-T30 27 Mar 2019d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Na fotce je X-T30, tělo i ovládání má stejné."
+   },
+   "zepredu": {
+    "soubor": "img/xt30ii-f.jpg",
+    "commons": "Fujifilm X-T30 II.jpg",
+    "autor": "Henry Söderlund",
+    "licence": "CC BY 2.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt30ii-b.jpg",
+    "commons": "Fujifilm X-T30 27 Mar 2019f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Na fotce je X-T30."
+   }
+  }
+ },
+ {
+  "id": "xt50",
+  "znacka": "Fujifilm",
+  "nazev": "X-T50",
+  "rada": "xtt",
+  "rok": 2024,
+  "stav": "",
+  "poznamka": "Nejmenší tělo typu X-T se stabilizací.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 7,
+  "snimac": "APS-C",
+  "mpx": 40,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 123.8,
+  "vyska": 84,
+  "hloubka": 48.8,
+  "hmotnost": 438,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 22990,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t50",
+   "kusu": 32,
+   "ceny": [
+    [
+     "jako nový",
+     27373
+    ],
+    [
+     "výborný",
+     27618
+    ],
+    [
+     "dobrý",
+     24927
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Megapixel",
+    22990,
+    "https://www.megapixel.cz/fujifilm-x-t50-telo-bazar-5426698785"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt50-t.jpg",
+    "commons": "Fujifilm X-T50 25 may 2025d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/xt50-f.jpg",
+    "commons": "Fujifilm X-T50 25 may 2025c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/xt50-b.jpg",
+    "commons": "Fujifilm X-T50 25 may 2025e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "xt30iii",
+  "znacka": "Fujifilm",
+  "nazev": "X-T30 III",
+  "rada": "xtt",
+  "rok": 2025,
+  "stav": "",
+  "poznamka": "Novější procesor a ostření, vlevo kolečko filmových simulací.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 118.4,
+  "vyska": 82.8,
+  "hloubka": 46.8,
+  "hmotnost": 378,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 21502,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t30-iii",
+   "kusu": 12,
+   "ceny": [
+    [
+     "jako nový",
+     22114
+    ],
+    [
+     "výborný",
+     21502
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt30iii-t.jpg",
+    "commons": "Fujifilm X-T30 III 25 oct 2025e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/xt30iii-f.jpg",
+    "commons": "Fujifilm X-T30 III 25 oct 2025d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/xt30iii-b.jpg",
+    "commons": "Fujifilm X-T30 III 25 oct 2025f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "xt100",
+  "znacka": "Fujifilm",
+  "nazev": "X-T100",
+  "rada": "xt3",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "Vypadá jako X-T, ale kolečka jsou bez popisků.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "",
+  "hledacek": "elektronický",
+  "displej": "výklopný do stran, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 121,
+  "vyska": 83,
+  "hloubka": 47.4,
+  "hmotnost": 448,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 9149,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-t100",
+   "kusu": 10,
+   "ceny": [
+    [
+     "jako nový",
+     10861
+    ],
+    [
+     "výborný",
+     9883
+    ],
+    [
+     "dobrý",
+     9149
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt100-t.jpg",
+    "commons": "Fujifilm X-T100 8 Jun 2018e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt100-f.jpg",
+    "commons": "Fujifilm X-T100 8 Jun 2018d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt100-b.jpg",
+    "commons": "Fujifilm X-T100 8 Jun 2018f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xt200",
+  "znacka": "Fujifilm",
+  "nazev": "X-T200",
+  "rada": "xt3",
+  "rok": 2020,
+  "stav": "",
+  "poznamka": "Vypadá jako X-T, ale kolečka jsou bez popisků.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 121,
+  "vyska": 83.7,
+  "hloubka": 55.1,
+  "hmotnost": 370,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 9990,
+  "cena_pozn": "",
+  "mpb": null,
+  "obchody": [
+   [
+    "Megapixel",
+    9990,
+    "https://www.megapixel.cz/fujifilm-x-t200-telo-stribrna-bazar"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xt200-t.jpg",
+    "commons": "Fujifilm X-T200 9 feb 2020c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xt200-f.jpg",
+    "commons": "Fujifilm X-T200 9 feb 2020b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xt200-b.jpg",
+    "commons": "Fujifilm X-T200 9 feb 2020e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xh1",
+  "znacka": "Fujifilm",
+  "nazev": "X-H1",
+  "rada": "xh",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "Stabilizace za dobrou cenu, výměnou za velké tělo. Kompenzace jen tlačítkem.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": false,
+   "iso": "ano"
+  },
+  "stabilizace": 5.5,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "X-Processor Pro",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 139.8,
+  "vyska": 97.3,
+  "hloubka": 85.5,
+  "hmotnost": 673,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 16,
+  "simulace_pozn": "",
+  "cena": 13063,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-h1",
+   "kusu": 23,
+   "ceny": [
+    [
+     "výborný",
+     13797
+    ],
+    [
+     "dobrý",
+     13063
+    ],
+    [
+     "používaný",
+     12207
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xh1-t.jpg",
+    "commons": "Fujifilm X-H1 17 feb 2018e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Foceno zepředu, s připojeným gripem."
+   },
+   "zepredu": {
+    "soubor": "img/xh1-f.jpg",
+    "commons": "Fujifilm X-H1 17 feb 2018c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "S připojeným gripem."
+   },
+   "zezadu": {
+    "soubor": "img/xh1-b.jpg",
+    "commons": "Fujifilm X-H1 17 feb 2018f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "S připojeným gripem."
+   }
+  }
+ },
+ {
+  "id": "xh2",
+  "znacka": "Fujifilm",
+  "nazev": "X-H2",
+  "rada": "xh",
+  "rok": 2022,
+  "stav": "",
+  "poznamka": "Volič režimů a horní displej, ovládání jako u pracovních Canonů.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 7,
+  "snimac": "APS-C",
+  "mpx": 40,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 136.3,
+  "vyska": 92.9,
+  "hloubka": 84.6,
+  "hmotnost": 660,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "Reala Ace vyžaduje novější firmware.",
+  "cena": 31287,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-h2",
+   "kusu": 14,
+   "ceny": [
+    [
+     "jako nový",
+     36425
+    ],
+    [
+     "výborný",
+     35691
+    ],
+    [
+     "dobrý",
+     31287
+    ],
+    [
+     "používaný",
+     27129
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Fujifoto, používaný",
+    34900,
+    "https://www.fujifoto.cz/outlet-vyprodej/"
+   ],
+   [
+    "Megapixel, od",
+    36990,
+    "https://www.megapixel.cz/fujifilm-x-h2-telo-bazar-7650023307"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/xh2-f.jpg",
+    "commons": "Fujifilm X-H2 - front view - by Henry Söderlund (52435893413).jpg",
+    "autor": "Henry Söderlund",
+    "licence": "CC BY 2.0"
+   },
+   "zezadu": {
+    "soubor": "img/xh2-b.jpg",
+    "commons": "Fujifilm X-H2 4 nov 2022d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xh2s",
+  "znacka": "Fujifilm",
+  "nazev": "X-H2S",
+  "rada": "xh",
+  "rok": 2022,
+  "stav": "",
+  "poznamka": "Rychlá verze X-H2 na sport a video.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 7,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 136.3,
+  "vyska": 92.9,
+  "hloubka": 84.6,
+  "hmotnost": 660,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "Reala Ace vyžaduje novější firmware.",
+  "cena": 39849,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-h2s",
+   "kusu": 16,
+   "ceny": [
+    [
+     "jako nový",
+     43763
+    ],
+    [
+     "výborný",
+     43519
+    ],
+    [
+     "dobrý",
+     39849
+    ],
+    [
+     "používaný",
+     33734
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xh2s-t.jpg",
+    "commons": "Fujifilm X-H2S 17 Jul 2022f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xh2s-f.jpg",
+    "commons": "Fujifilm X-H2S 17 Jul 2022d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xh2s-b.jpg",
+    "commons": "Fujifilm X-H2S 17 Jul 2022g.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xs10",
+  "znacka": "Fujifilm",
+  "nazev": "X-S10",
+  "rada": "xs",
+  "rok": 2020,
+  "stav": "",
+  "poznamka": "Ovládá se podobně jako Canon, kolečka jsou bez popisků.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 6,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 126,
+  "vyska": 85.4,
+  "hloubka": 65.4,
+  "hmotnost": 465,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 18,
+  "simulace_pozn": "",
+  "cena": 16243,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-s10",
+   "kusu": 24,
+   "ceny": [
+    [
+     "jako nový",
+     18078
+    ],
+    [
+     "výborný",
+     17955
+    ],
+    [
+     "dobrý",
+     16243
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xs10-t.jpg",
+    "commons": "Fujifilm X-S10 25 nov 2020e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xs10-f.jpg",
+    "commons": "Fujifilm X-S10 25 nov 2020d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xs10-b.jpg",
+    "commons": "Fujifilm X-S10 25 nov 2020f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xs20",
+  "znacka": "Fujifilm",
+  "nazev": "X-S20",
+  "rada": "xs",
+  "rok": 2023,
+  "stav": "",
+  "poznamka": "X-S10 s větší baterií a novějším ostřením.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 7,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 127.7,
+  "vyska": 85.1,
+  "hloubka": 65.4,
+  "hmotnost": 491,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "Reala Ace vyžaduje novější firmware.",
+  "cena": 27373,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x-s20",
+   "kusu": 14,
+   "ceny": [
+    [
+     "jako nový",
+     28107
+    ],
+    [
+     "výborný",
+     27373
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xs20-t.jpg",
+    "commons": "Fujifilm X-S20 19 aug 2023d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xs20-f.jpg",
+    "commons": "Fujifilm X-S20 19 aug 2023c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xs20-b.jpg",
+    "commons": "Fujifilm X-S20 19 aug 2023e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "g50s",
+  "znacka": "Fujifilm",
+  "nazev": "GFX 50S",
+  "rada": "gfx",
+  "rok": 2017,
+  "stav": "",
+  "poznamka": "Rozměry i váha jsou bez nasazeného hledáčku. Kompenzace jen tlačítkem.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": false,
+   "iso": "ano"
+  },
+  "stabilizace": 0,
+  "snimac": "střední formát",
+  "mpx": 51,
+  "procesor": "X-Processor Pro",
+  "hledacek": "elektronický, odnímatelný",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 147.5,
+  "vyska": 94.2,
+  "hloubka": 91.4,
+  "hmotnost": 825,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 17,
+  "simulace_pozn": "Classic Neg. a Eterna vyžadují novější firmware.",
+  "cena": 35935,
+  "cena_pozn": "od",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx-50s",
+   "kusu": 5,
+   "ceny": [
+    [
+     "stav neuveden",
+     35935
+    ],
+    [
+     "nejdražší kus",
+     39849
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/g50s-f.jpg",
+    "commons": "2016 Photokina - Fujifilm - by 2eight - DSC6622.jpg",
+    "autor": "Stefan Brending (2eight)",
+    "licence": "CC BY-SA 3.0 de"
+   }
+  }
+ },
+ {
+  "id": "g50r",
+  "znacka": "Fujifilm",
+  "nazev": "GFX 50R",
+  "rada": "gfx",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "Jediná GFX s výměnným objektivem, která má obě kolečka.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "střední formát",
+  "mpx": 51,
+  "procesor": "X-Processor Pro",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 160.7,
+  "vyska": 96.5,
+  "hloubka": 66.4,
+  "hmotnost": 775,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 17,
+  "simulace_pozn": "Classic Neg. a Eterna vyžadují novější firmware.",
+  "cena": 50613,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx-50r",
+   "kusu": 6,
+   "ceny": [
+    [
+     "výborný",
+     54282
+    ],
+    [
+     "dobrý",
+     50613
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/g50r-t.jpg",
+    "commons": "Fujifilm GFX 50R 9 feb 2020c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/g50r-f.jpg",
+    "commons": "Fujifilm GFX 50R 9 feb 2020b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/g50r-b.jpg",
+    "commons": "Fujifilm GFX 50R 9 feb 2020d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "g100",
+  "znacka": "Fujifilm",
+  "nazev": "GFX100",
+  "rada": "gfx",
+  "rok": 2019,
+  "stav": "",
+  "poznamka": "Největší z nich, grip je součást těla.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 5.5,
+  "snimac": "střední formát",
+  "mpx": 102,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický, odnímatelný",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 156.2,
+  "vyska": 163.6,
+  "hloubka": 102.9,
+  "hmotnost": 1400,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 19,
+  "simulace_pozn": "Classic Neg., Nostalgic Neg. a Eterna Bleach Bypass vyžadují novější firmware.",
+  "cena": 68714,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx-100",
+   "kusu": 2,
+   "ceny": [
+    [
+     "stav neuveden",
+     68714
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/g100-t.jpg",
+    "commons": "Fujifilm GFX100 26 oct 2019e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/g100-f.jpg",
+    "commons": "Fujifilm GFX100 26 oct 2019g.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/g100-b.jpg",
+    "commons": "Fujifilm GFX100 26 oct 2019f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "g100s",
+  "znacka": "Fujifilm",
+  "nazev": "GFX100S",
+  "rada": "gfx",
+  "rok": 2021,
+  "stav": "",
+  "poznamka": "Volič režimů a horní displej.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 6,
+  "snimac": "střední formát",
+  "mpx": 102,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 150,
+  "vyska": 104.2,
+  "hloubka": 87.2,
+  "hmotnost": 900,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 19,
+  "simulace_pozn": "",
+  "cena": 57707,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx-100s",
+   "kusu": 9,
+   "ceny": [
+    [
+     "jako nový",
+     67003
+    ],
+    [
+     "výborný",
+     61376
+    ],
+    [
+     "dobrý",
+     57707
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/g100s-f.jpg",
+    "commons": "2023-08-22 - Fujifilm GFX 100S body without lens - elevated frontal view -- DSG5461-1 (HiRes).jpg",
+    "autor": "Franz van Duns",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "g50s2",
+  "znacka": "Fujifilm",
+  "nazev": "GFX50S II",
+  "rada": "gfx",
+  "rok": 2021,
+  "stav": "",
+  "poznamka": "Tělo GFX100S se starším snímačem.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 6.5,
+  "snimac": "střední formát",
+  "mpx": 51,
+  "procesor": "X-Processor 4",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 150,
+  "vyska": 104.2,
+  "hloubka": 87.2,
+  "hmotnost": 900,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 19,
+  "simulace_pozn": "",
+  "cena": 49390,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx-50s-ii",
+   "kusu": 13,
+   "ceny": [
+    [
+     "výborný",
+     53304
+    ],
+    [
+     "dobrý",
+     49390
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Megapixel",
+    51990,
+    "https://www.megapixel.cz/fujifilm-gfx-50s-ii-telo-bazar-0044359851"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/g50s2-t.jpg",
+    "commons": "Fujifilm GFX50S II 10 nov 2021f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/g50s2-f.jpg",
+    "commons": "Fujifilm GFX50S II 10 nov 2021e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/g50s2-b.jpg",
+    "commons": "Fujifilm GFX50S II 10 nov 2021h.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "g1002",
+  "znacka": "Fujifilm",
+  "nazev": "GFX100 II",
+  "rada": "gfx",
+  "rok": 2023,
+  "stav": "",
+  "poznamka": "Nejvyšší model středního formátu.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8,
+  "snimac": "střední formát",
+  "mpx": 102,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický, odnímatelný",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 152.4,
+  "vyska": 117.4,
+  "hloubka": 98.6,
+  "hmotnost": 1030,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 139166,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx-100-ii",
+   "kusu": 1,
+   "ceny": [
+    [
+     "stav neuveden",
+     139166
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Megapixel",
+    149990,
+    "https://www.megapixel.cz/fujifilm-gfx-100-ii-telo-bazar-8472992134"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/g1002-t.jpg",
+    "commons": "Fujifilm GFX100 II 2 dec 2023f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/g1002-f.jpg",
+    "commons": "Fujifilm GFX100 II 2 dec 2023e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/g1002-b.jpg",
+    "commons": "Fujifilm GFX100 II 2 dec 2023g.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY 4.0"
+   }
+  }
+ },
+ {
+  "id": "g100s2",
+  "znacka": "Fujifilm",
+  "nazev": "GFX100S II",
+  "rada": "gfx",
+  "rok": 2024,
+  "stav": "",
+  "poznamka": "Lehčí a novější GFX100S.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8,
+  "snimac": "střední formát",
+  "mpx": 102,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "výklopný do dvou směrů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 150,
+  "vyska": 104.2,
+  "hloubka": 87.2,
+  "hmotnost": 883,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 102472,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx-100s-ii",
+   "kusu": 1,
+   "ceny": [
+    [
+     "stav neuveden",
+     102472
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/g100s2-t.jpg",
+    "commons": "Fujifilm GFX100S II 25 may 2024c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/g100s2-f.jpg",
+    "commons": "Fujifilm GFX100S II 25 may 2024b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "x100",
+  "znacka": "Fujifilm",
+  "nazev": "X100",
+  "rada": "x100",
+  "rok": 2011,
+  "stav": "",
+  "poznamka": "Původní model. Kolečka i clonový kroužek, ale pomalé ostření a nejmíň simulací z řady.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 12,
+  "procesor": "EXR",
+  "hledacek": "hybridní",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 126.5,
+  "vyska": 74.4,
+  "hloubka": 53.9,
+  "hmotnost": 445,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 8,
+  "simulace_pozn": "",
+  "cena": 11717,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x100",
+   "kusu": 28,
+   "ceny": [
+    [
+     "jako nový",
+     15142
+    ],
+    [
+     "výborný",
+     13674
+    ],
+    [
+     "dobrý",
+     11717
+    ],
+    [
+     "používaný",
+     10739
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/x100-t.jpg",
+    "commons": "Fujifilm X100 003.jpg",
+    "autor": "Nienetwiler",
+    "licence": "CC BY-SA 3.0"
+   },
+   "zepredu": {
+    "soubor": "img/x100-f.jpg",
+    "commons": "Fujifilm X100 001.jpg",
+    "autor": "Nienetwiler",
+    "licence": "CC BY-SA 3.0"
+   },
+   "zezadu": {
+    "soubor": "img/x100-b.jpg",
+    "commons": "Fujifilm X100 002.jpg",
+    "autor": "Nienetwiler",
+    "licence": "CC BY-SA 3.0"
+   }
+  }
+ },
+ {
+  "id": "x100s",
+  "znacka": "Fujifilm",
+  "nazev": "X100S",
+  "rada": "x100",
+  "rok": 2013,
+  "stav": "",
+  "poznamka": "Rychlejší ostření než X100, ale ještě bez Classic Chrome.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "hybridní",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 126.5,
+  "vyska": 74.4,
+  "hloubka": 53.9,
+  "hmotnost": 445,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 10,
+  "simulace_pozn": "",
+  "cena": 14775,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x100s",
+   "kusu": 9,
+   "ceny": [
+    [
+     "výborný",
+     18567
+    ],
+    [
+     "dobrý",
+     14775
+    ],
+    [
+     "používaný",
+     11595
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/x100s-t.jpg",
+    "commons": "Sexy curves of Fujifilm X100.jpg",
+    "autor": "Felipe Valduga",
+    "licence": "CC BY 2.0",
+    "pozn": "Detail koleček."
+   },
+   "zepredu": {
+    "soubor": "img/x100s-f.jpg",
+    "commons": "2013 Fujifilm X100S 2013 CP+.jpg",
+    "autor": "Morio",
+    "licence": "CC BY-SA 3.0"
+   }
+  }
+ },
+ {
+  "id": "x100t",
+  "znacka": "Fujifilm",
+  "nazev": "X100T",
+  "rada": "x100",
+  "rok": 2014,
+  "stav": "",
+  "poznamka": "Clonový kroužek po třetinách EV, lepší hledáček.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "hybridní",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 126.5,
+  "vyska": 74.4,
+  "hloubka": 52.4,
+  "hmotnost": 440,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 16121,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x100t-black",
+   "kusu": 9,
+   "ceny": [
+    [
+     "jako nový",
+     23826
+    ],
+    [
+     "výborný",
+     22603
+    ],
+    [
+     "dobrý",
+     16121
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/x100t-t.jpg",
+    "commons": "Fujifilm X100T (16130494988).jpg",
+    "autor": "Kārlis Dambrāns",
+    "licence": "CC BY 2.0"
+   },
+   "zepredu": {
+    "soubor": "img/x100t-f.jpg",
+    "commons": "Fujifilm X100T front 2016 China P&E.jpg",
+    "autor": "Morio",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/x100t-b.jpg",
+    "commons": "Fujifilm X100T (16318054465).jpg",
+    "autor": "Kārlis Dambrāns",
+    "licence": "CC BY 2.0"
+   }
+  }
+ },
+ {
+  "id": "x100f",
+  "znacka": "Fujifilm",
+  "nazev": "X100F",
+  "rada": "x100",
+  "rok": 2017,
+  "stav": "",
+  "poznamka": "Nejkompaktnější celek s 24 Mpx. Z obchodu stojí kolem 20 tisíc.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "v kolečku času"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "X-Processor Pro",
+  "hledacek": "hybridní",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 126.5,
+  "vyska": 74.8,
+  "hloubka": 52.4,
+  "hmotnost": 469,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 15,
+  "simulace_pozn": "",
+  "cena": 19990,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x100f",
+   "kusu": 37,
+   "ceny": [
+    [
+     "výborný",
+     23826
+    ],
+    [
+     "dobrý",
+     21380
+    ]
+   ]
+  },
+  "obchody": [
+   [
+    "Fujifoto, po kontrole a čištění, 2 baterie",
+    19990,
+    "https://www.fujifoto.cz/outlet-vyprodej/"
+   ]
+  ],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/x100f-f.jpg",
+    "commons": "Fujifilm X100F.jpg",
+    "autor": "Ishootyoudotcom",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "x100v",
+  "znacka": "Fujifilm",
+  "nazev": "X100V",
+  "rada": "x100",
+  "rok": 2020,
+  "stav": "",
+  "poznamka": "Nový objektiv a výklopný displej. Utěsněný až s kroužkem a filtrem.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "v kolečku času"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 26,
+  "procesor": "X-Processor 4",
+  "hledacek": "hybridní",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 128,
+  "vyska": 74.8,
+  "hloubka": 53.3,
+  "hmotnost": 478,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 17,
+  "simulace_pozn": "",
+  "cena": 31777,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x100v",
+   "kusu": 36,
+   "ceny": [
+    [
+     "jako nový",
+     35935
+    ],
+    [
+     "výborný",
+     34957
+    ],
+    [
+     "dobrý",
+     31777
+    ],
+    [
+     "používaný",
+     29086
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/x100v-t.jpg",
+    "commons": "Fujifilm X100V 9 feb 2020d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/x100v-f.jpg",
+    "commons": "Fujifilm X100V 9 feb 2020b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/x100v-b.jpg",
+    "commons": "Fujifilm X100V 9 feb 2020e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "x100vi",
+  "znacka": "Fujifilm",
+  "nazev": "X100VI",
+  "rada": "x100",
+  "rok": 2024,
+  "stav": "",
+  "poznamka": "Jediná X100 se stabilizací.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "v kolečku času"
+  },
+  "stabilizace": 6,
+  "snimac": "APS-C",
+  "mpx": 40,
+  "procesor": "X-Processor 5",
+  "hledacek": "hybridní",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 128,
+  "vyska": 74.8,
+  "hloubka": 55.3,
+  "hmotnost": 521,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 40094,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x100-vi",
+   "kusu": 64,
+   "ceny": [
+    [
+     "jako nový",
+     42785
+    ],
+    [
+     "výborný",
+     41317
+    ],
+    [
+     "dobrý",
+     40094
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/x100vi-t.jpg",
+    "commons": "Fujifilm X100VI 25 may 2024c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/x100vi-f.jpg",
+    "commons": "Fujifilm X100VI 25 may 2024a.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0",
+    "pozn": "Stříbrná a černá verze."
+   },
+   "zezadu": {
+    "soubor": "img/x100vi-b.jpg",
+    "commons": "Fujifilm X100VI 25 may 2024d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "x70",
+  "znacka": "Fujifilm",
+  "nazev": "X70",
+  "rada": "x70",
+  "rok": 2016,
+  "stav": "",
+  "poznamka": "Nejmenší Fuji s oběma kolečky, k tomu clonový kroužek. Objektiv odpovídá 28 mm. Nejlevnější kus u MPB (13 063 Kč) má vadné body na displeji.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 16,
+  "procesor": "EXR II",
+  "hledacek": "",
+  "displej": "výklopný o 180°, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 112.5,
+  "vyska": 64.4,
+  "hloubka": 44.4,
+  "hmotnost": 340,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 19790,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-x70",
+   "kusu": 7,
+   "ceny": [
+    [
+     "jako nový",
+     25661
+    ],
+    [
+     "výborný",
+     23582
+    ],
+    [
+     "dobrý",
+     19790
+    ],
+    [
+     "hodně používaný",
+     13063
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/x70-f.jpg",
+    "commons": "Fujifilm X70 20160403.jpg",
+    "autor": "Focus35mm",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "xf10",
+  "znacka": "Fujifilm",
+  "nazev": "XF10",
+  "rada": "x70",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "Stejně malý jako X70, ale bez koleček času a kompenzace.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "",
+  "hledacek": "",
+  "displej": "pevný, dotykový",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vestavěný",
+  "pevny_objektiv": true,
+  "sirka": 112.5,
+  "vyska": 64.4,
+  "hloubka": 41,
+  "hmotnost": 279,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 11,
+  "simulace_pozn": "",
+  "cena": 18200,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-xf10",
+   "kusu": 7,
+   "ceny": [
+    [
+     "jako nový",
+     19912
+    ],
+    [
+     "výborný",
+     18200
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/xf10-t.jpg",
+    "commons": "Fujifilm XF10 7 sep 2018d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/xf10-f.jpg",
+    "commons": "Fujifilm XF10 7 sep 2018b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/xf10-b.jpg",
+    "commons": "Fujifilm XF10 7 sep 2018e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "grf",
+  "znacka": "Fujifilm",
+  "nazev": "GFX100RF",
+  "rada": "rf",
+  "rok": 2025,
+  "stav": "",
+  "poznamka": "Střední formát s pevným objektivem 35 mm f/4 a clonovým kroužkem.",
+  "kolecka": {
+   "cas": true,
+   "kompenzace": true,
+   "iso": "v kolečku času"
+  },
+  "stabilizace": 0,
+  "snimac": "střední formát",
+  "mpx": 102,
+  "procesor": "X-Processor 5",
+  "hledacek": "elektronický",
+  "displej": "výklopný, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": true,
+  "sirka": 133.5,
+  "vyska": 90.4,
+  "hloubka": 76.5,
+  "hmotnost": 735,
+  "simulace": [
+   "Provia",
+   "Velvia",
+   "Astia",
+   "PRO Neg. Hi",
+   "PRO Neg. Std",
+   "Classic Chrome",
+   "Acros",
+   "Eterna",
+   "Classic Neg.",
+   "Eterna Bleach Bypass",
+   "Nostalgic Neg.",
+   "Reala Ace",
+   "Černobílá",
+   "Sépie"
+  ],
+  "simulaci": 20,
+  "simulace_pozn": "",
+  "cena": 91465,
+  "cena_pozn": "od",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/fujifilm-gfx100rf",
+   "kusu": 2,
+   "ceny": [
+    [
+     "stav neuveden",
+     91465
+    ],
+    [
+     "nejdražší kus",
+     95868
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/grf-f.jpg",
+    "commons": "Fujifilm GFX100RF 25 oct 2025c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/grf-b.jpg",
+    "commons": "Fujifilm GFX100RF 25 oct 2025d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "m",
+  "znacka": "Canon",
+  "nazev": "EOS M",
+  "rada": "eosm",
+  "rok": 2012,
+  "stav": "",
+  "poznamka": "První bezzrcadlovka Canonu. Maličká, ale s pomalým ostřením a bez blesku.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 18,
+  "procesor": "DIGIC 5",
+  "hledacek": "",
+  "displej": "pevný, dotykový",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 108.6,
+  "vyska": 66.5,
+  "hloubka": 32.3,
+  "hmotnost": 298,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 4012,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m",
+   "kusu": 1,
+   "ceny": [
+    [
+     "výborný",
+     4012
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/m-t.jpg",
+    "commons": "Canon EOS M white top 20140708.jpg",
+    "autor": "MiNe",
+    "licence": "CC BY 2.0"
+   },
+   "zepredu": {
+    "soubor": "img/m-f.jpg",
+    "commons": "Canon EOS M white face 20140708.jpg",
+    "autor": "MiNe",
+    "licence": "CC BY 2.0"
+   },
+   "zezadu": {
+    "soubor": "img/m-b.jpg",
+    "commons": "Canon EOS M white rear 20140708.jpg",
+    "autor": "MiNe",
+    "licence": "CC BY 2.0"
+   }
+  }
+ },
+ {
+  "id": "m2",
+  "znacka": "Canon",
+  "nazev": "EOS M2",
+  "rada": "eosm",
+  "rok": 2013,
+  "stav": "",
+  "poznamka": "Rychlejší ostření než EOS M. Prodávala se hlavně v Asii.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 18,
+  "procesor": "DIGIC 5",
+  "hledacek": "",
+  "displej": "pevný, dotykový",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 108.6,
+  "vyska": 66.5,
+  "hloubka": 32.3,
+  "hmotnost": 274,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 0,
+  "cena_pozn": "",
+  "mpb": null,
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m2-f.jpg",
+    "commons": "Canon EOS M2.jpg",
+    "autor": "TTTNIS",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/m2-b.jpg",
+    "commons": "Canon EOS M2 02.jpg",
+    "autor": "TTTNIS",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "m3",
+  "znacka": "Canon",
+  "nazev": "EOS M3",
+  "rada": "eosm",
+  "rok": 2015,
+  "stav": "",
+  "poznamka": "Nejlevnější Canon s popsaným kolečkem kompenzace. Hledáček jen jako doplněk.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 6",
+  "hledacek": "",
+  "displej": "výklopný o 180° nahoru a 45° dolů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 110.9,
+  "vyska": 68,
+  "hloubka": 44.4,
+  "hmotnost": 366,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 4746,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m3",
+   "kusu": 3,
+   "ceny": [
+    [
+     "výborný",
+     5480
+    ],
+    [
+     "dobrý",
+     4746
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m3-f.jpg",
+    "commons": "Canon EOS M3.jpg",
+    "autor": "Akinori YAMADA",
+    "licence": "CC BY 2.0"
+   }
+  }
+ },
+ {
+  "id": "m5",
+  "znacka": "Canon",
+  "nazev": "EOS M5",
+  "rada": "eosm",
+  "rok": 2016,
+  "stav": "",
+  "poznamka": "Jediná EOS M, která má kolečko kompenzace i hledáček.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 7",
+  "hledacek": "elektronický",
+  "displej": "výklopný o 85° nahoru a 180° dolů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 115.6,
+  "vyska": 89.2,
+  "hloubka": 60.6,
+  "hmotnost": 427,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 6213,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m5",
+   "kusu": 7,
+   "ceny": [
+    [
+     "výborný",
+     6825
+    ],
+    [
+     "dobrý",
+     6213
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m5-f.jpg",
+    "commons": "Canon EOS M5 front-left 2017 CP+.jpg",
+    "autor": "Morio",
+    "licence": "CC BY-SA 3.0"
+   },
+   "zezadu": {
+    "soubor": "img/m5-b.jpg",
+    "commons": "Canon EOS M5 rear-right 2017 CP+.jpg",
+    "autor": "Morio",
+    "licence": "CC BY-SA 3.0"
+   }
+  }
+ },
+ {
+  "id": "m6",
+  "znacka": "Canon",
+  "nazev": "EOS M6",
+  "rada": "eosm",
+  "rok": 2017,
+  "stav": "",
+  "poznamka": "Kolečko kompenzace, které nástupce M6 Mark II už nemá. Hledáček jen jako doplněk.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": true,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 7",
+  "hledacek": "",
+  "displej": "výklopný o 180° nahoru a 45° dolů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 112,
+  "vyska": 68,
+  "hloubka": 44.5,
+  "hmotnost": 390,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 8904,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m6",
+   "kusu": 8,
+   "ceny": [
+    [
+     "výborný",
+     9394
+    ],
+    [
+     "dobrý",
+     8904
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m6-f.jpg",
+    "commons": "Canon EOS M6 front-left 2017 CP+.jpg",
+    "autor": "Morio",
+    "licence": "CC BY-SA 3.0"
+   }
+  }
+ },
+ {
+  "id": "m62",
+  "znacka": "Canon",
+  "nazev": "EOS M6 Mark II",
+  "rada": "eosm",
+  "rok": 2019,
+  "stav": "",
+  "poznamka": "Místo kolečka kompenzace má kolečko bez hodnot s tlačítkem Dial Func. Hledáček jen jako doplněk.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 32.5,
+  "procesor": "DIGIC 8",
+  "hledacek": "",
+  "displej": "výklopný o 180° nahoru a 45° dolů, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 119.6,
+  "vyska": 70,
+  "hloubka": 49.2,
+  "hmotnost": 408,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 12574,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m6-ii",
+   "kusu": 17,
+   "ceny": [
+    [
+     "jako nový",
+     13919
+    ],
+    [
+     "výborný",
+     14041
+    ],
+    [
+     "dobrý",
+     12574
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m62-f.jpg",
+    "commons": "Canon EOS M6 Mark II, 01.jpg",
+    "autor": "Malopez 21",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/m62-b.jpg",
+    "commons": "Canon EOS M6 Mark II, 02.jpg",
+    "autor": "Malopez 21",
+    "licence": "CC BY-SA 4.0"
+   },
+   "shora": {
+    "soubor": "img/m62-t.jpg",
+    "commons": "Canon EOS M6 Mark II, 03.jpg",
+    "autor": "Malopez 21",
+    "licence": "CC BY-SA 4.0",
+    "popis": "Vyklopený displej"
+   }
+  }
+ },
+ {
+  "id": "m10",
+  "znacka": "Canon",
+  "nazev": "EOS M10",
+  "rada": "eosm",
+  "rok": 2015,
+  "stav": "",
+  "poznamka": "Základní model s jedním kolečkem.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 18,
+  "procesor": "DIGIC 6",
+  "hledacek": "",
+  "displej": "výklopný o 180° nahoru, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 108,
+  "vyska": 66.6,
+  "hloubka": 35,
+  "hmotnost": 301,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 3205,
+  "cena_pozn": "používaný",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m10",
+   "kusu": 2,
+   "ceny": [
+    [
+     "používaný",
+     3205
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m10-f.jpg",
+    "commons": "CANON M10 with 15-45.jpg",
+    "autor": "Simon Hark",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/m10-b.jpg",
+    "commons": "Canon EOS M10 rear.jpg",
+    "autor": "Pmsyyz",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "m100",
+  "znacka": "Canon",
+  "nazev": "EOS M100",
+  "rada": "eosm",
+  "rok": 2017,
+  "stav": "",
+  "poznamka": "Nástupce M10 s novějším snímačem.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 7",
+  "hledacek": "",
+  "displej": "výklopný o 180° nahoru, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 108.2,
+  "vyska": 67.1,
+  "hloubka": 35.1,
+  "hmotnost": 302,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 0,
+  "cena_pozn": "",
+  "mpb": null,
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m100-f.jpg",
+    "commons": "Canon EOS M100 black 02.jpg",
+    "autor": "Marcel Rogge",
+    "licence": "CC BY-SA 4.0"
+   },
+   "shora": {
+    "soubor": "img/m100-t.jpg",
+    "commons": "Canon EOS M100 black 03.jpg",
+    "autor": "Marcel Rogge",
+    "licence": "CC BY-SA 4.0",
+    "popis": "Vyklopený displej"
+   }
+  }
+ },
+ {
+  "id": "m200",
+  "znacka": "Canon",
+  "nazev": "EOS M200",
+  "rada": "eosm",
+  "rok": 2019,
+  "stav": "",
+  "poznamka": "Poslední malá EOS M, ostří i na oči.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 8",
+  "hledacek": "",
+  "displej": "výklopný o 180° nahoru, dotykový",
+  "vyklapeni": "nahoru",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 108.2,
+  "vyska": 67.1,
+  "hloubka": 35.1,
+  "hmotnost": 299,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 8537,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m200",
+   "kusu": 1,
+   "ceny": [
+    [
+     "výborný",
+     8537
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m200-f.jpg",
+    "commons": "Canon EOS M200.jpg",
+    "autor": "Henry Söderlund",
+    "licence": "CC BY 2.0"
+   },
+   "shora": {
+    "soubor": "img/m200-t.jpg",
+    "commons": "HK MKE 旺角東 Mong Kok East 新世紀廣場 MOKO Grand Century Place One office 佳能 Canon Camera products 體驗館 Showroom December 2021 SS2 11.jpg",
+    "autor": "GAULUAEN Yamwzld00",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "m50",
+  "znacka": "Canon",
+  "nazev": "EOS M50",
+  "rada": "eosm",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "Malá zrcadlovka bez zrcátka, hlavně na video a rodinu.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 8",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.3,
+  "vyska": 88.1,
+  "hloubka": 58.7,
+  "hmotnost": 387,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 7192,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m50",
+   "kusu": 12,
+   "ceny": [
+    [
+     "jako nový",
+     8537
+    ],
+    [
+     "výborný",
+     8293
+    ],
+    [
+     "dobrý",
+     7192
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/m50-t.jpg",
+    "commons": "Canon Eos Kiss M 29 mar 2018f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Na fotce je japonská verze Kiss M."
+   },
+   "zepredu": {
+    "soubor": "img/m50-f.jpg",
+    "commons": "Canon Eos Kiss M 29 mar 2018d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Na fotce je japonská verze Kiss M."
+   },
+   "zezadu": {
+    "soubor": "img/m50-b.jpg",
+    "commons": "Canon Eos Kiss M 29 mar 2018b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Na fotce je japonská verze Kiss M."
+   }
+  }
+ },
+ {
+  "id": "m502",
+  "znacka": "Canon",
+  "nazev": "EOS M50 Mark II",
+  "rada": "eosm",
+  "rok": 2020,
+  "stav": "",
+  "poznamka": "Drobné vylepšení M50. Poslední EOS M vůbec.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 8",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.3,
+  "vyska": 88.1,
+  "hloubka": 58.7,
+  "hmotnost": 387,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 9149,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-m50-ii",
+   "kusu": 15,
+   "ceny": [
+    [
+     "jako nový",
+     11351
+    ],
+    [
+     "výborný",
+     10617
+    ],
+    [
+     "dobrý",
+     9149
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/m502-f.jpg",
+    "commons": "Canon EOS M50 Mark II.jpg",
+    "autor": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Bílá a černá verze."
+   }
+  }
+ },
+ {
+  "id": "r",
+  "znacka": "Canon",
+  "nazev": "EOS R",
+  "rada": "rff",
+  "rok": 2018,
+  "stav": "",
+  "poznamka": "První Canon s bajonetem RF. Horní displej a dotyková lišta místo joysticku.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "full frame",
+  "mpx": 30,
+  "procesor": "DIGIC 8",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 135.8,
+  "vyska": 98.3,
+  "hloubka": 84.4,
+  "hmotnost": 660,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 13919,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r",
+   "kusu": 65,
+   "ceny": [
+    [
+     "jako nový",
+     15998
+    ],
+    [
+     "výborný",
+     13919
+    ],
+    [
+     "dobrý",
+     14408
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r-t.jpg",
+    "commons": "Canon EOS R 07 sep 2018d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r-f.jpg",
+    "commons": "Canon EOS R 07 sep 2018a.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r-b.jpg",
+    "commons": "Canon EOS R 07 sep 2018e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "rp",
+  "znacka": "Canon",
+  "nazev": "EOS RP",
+  "rada": "rff",
+  "rok": 2019,
+  "stav": "",
+  "poznamka": "Nejlevnější cesta k full frame.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "full frame",
+  "mpx": 26,
+  "procesor": "DIGIC 8",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 132.5,
+  "vyska": 85,
+  "hloubka": 70,
+  "hmotnost": 485,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 10005,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-rp",
+   "kusu": 14,
+   "ceny": [
+    [
+     "jako nový",
+     12451
+    ],
+    [
+     "výborný",
+     12574
+    ],
+    [
+     "dobrý",
+     10005
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/rp-t.jpg",
+    "commons": "Canon EOS RP 27 Mar 2019b.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/rp-f.jpg",
+    "commons": "Canon EOS RP 27 Mar 2019f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/rp-b.jpg",
+    "commons": "Canon EOS RP 27 Mar 2019d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r8",
+  "znacka": "Canon",
+  "nazev": "EOS R8",
+  "rada": "rff",
+  "rok": 2023,
+  "stav": "",
+  "poznamka": "Snímač z R6 Mark II v těle RP. Nejlehčí full frame v tabulce.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "full frame",
+  "mpx": 24,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 132.5,
+  "vyska": 86.1,
+  "hloubka": 70,
+  "hmotnost": 461,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 19790,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r8",
+   "kusu": 41,
+   "ceny": [
+    [
+     "jako nový",
+     22726
+    ],
+    [
+     "výborný",
+     23093
+    ],
+    [
+     "dobrý",
+     19790
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r8-t.jpg",
+    "commons": "Canon EOS R8 27 may 2023e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r8-f.jpg",
+    "commons": "Canon EOS R8 27 may 2023c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r8-b.jpg",
+    "commons": "Canon EOS R8 27 may 2023f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r82",
+  "znacka": "Canon",
+  "nazev": "EOS R8 Mark II",
+  "rada": "rff",
+  "rok": 2026,
+  "stav": "",
+  "poznamka": "Hranaté tělo jako ze starých EOS, nově stabilizace a joystick.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 7.5,
+  "snimac": "full frame",
+  "mpx": 24,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 131.4,
+  "vyska": 90,
+  "hloubka": 79.7,
+  "hmotnost": 546,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 0,
+  "cena_pozn": "",
+  "mpb": null,
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r82-t.jpg",
+    "commons": "Canon EOS R8 Mark II 11 oct 2026d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/r82-f.jpg",
+    "commons": "Canon EOS R8 Mark II 11 oct 2026c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/r82-b.jpg",
+    "commons": "Canon EOS R8 Mark II 11 oct 2026e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "r6",
+  "znacka": "Canon",
+  "nazev": "EOS R6",
+  "rada": "rff",
+  "rok": 2020,
+  "stav": "",
+  "poznamka": "Nejlevnější full frame Canon se stabilizací.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8,
+  "snimac": "full frame",
+  "mpx": 20,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 138.4,
+  "vyska": 97.5,
+  "hloubka": 88.4,
+  "hmotnost": 680,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 23582,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r6",
+   "kusu": 113,
+   "ceny": [
+    [
+     "jako nový",
+     25416
+    ],
+    [
+     "výborný",
+     23704
+    ],
+    [
+     "dobrý",
+     23582
+    ],
+    [
+     "používaný",
+     17344
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "zepredu": {
+    "soubor": "img/r6-f.jpg",
+    "commons": "Canon R6 und RF 85 2,0-8065.jpg",
+    "autor": "GodeNehler",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r62",
+  "znacka": "Canon",
+  "nazev": "EOS R6 Mark II",
+  "rada": "rff",
+  "rok": 2022,
+  "stav": "",
+  "poznamka": "Všestranný model na sport i rodinu.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8,
+  "snimac": "full frame",
+  "mpx": 24,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 138.4,
+  "vyska": 98.4,
+  "hloubka": 88.4,
+  "hmotnost": 670,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 32021,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r6-mark-ii",
+   "kusu": 103,
+   "ceny": [
+    [
+     "jako nový",
+     36914
+    ],
+    [
+     "výborný",
+     35935
+    ],
+    [
+     "dobrý",
+     32021
+    ],
+    [
+     "používaný",
+     23949
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r62-t.jpg",
+    "commons": "Canon EOS R6 Mark II 9 jan 2023e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r62-f.jpg",
+    "commons": "Canon EOS R6 Mark II 9 jan 2023d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r62-b.jpg",
+    "commons": "Canon EOS R6 Mark II 9 jan 2023f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r63",
+  "znacka": "Canon",
+  "nazev": "EOS R6 Mark III",
+  "rada": "rff",
+  "rok": 2025,
+  "stav": "",
+  "poznamka": "Víc megapixelů a karta CFexpress.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8.5,
+  "snimac": "full frame",
+  "mpx": 32.5,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 138.4,
+  "vyska": 98.4,
+  "hloubka": 88.4,
+  "hmotnost": 699,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 59908,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r6-mark-iii",
+   "kusu": 14,
+   "ceny": [
+    [
+     "jako nový",
+     60398
+    ],
+    [
+     "výborný",
+     59908
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r63-t.jpg",
+    "commons": "Canon EOS R6 Mark III 26 nov 2025e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/r63-f.jpg",
+    "commons": "Canon EOS R6 Mark III 26 nov 2025c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/r63-b.jpg",
+    "commons": "Canon EOS R6 Mark III 26 nov 2025f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "r5",
+  "znacka": "Canon",
+  "nazev": "EOS R5",
+  "rada": "rff",
+  "rok": 2020,
+  "stav": "",
+  "poznamka": "Vysoké rozlišení i rychlost. Režim se volí tlačítkem a horním displejem.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8,
+  "snimac": "full frame",
+  "mpx": 45,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 138.5,
+  "vyska": 97.5,
+  "hloubka": 88,
+  "hmotnost": 738,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 43274,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r5",
+   "kusu": 63,
+   "ceny": [
+    [
+     "jako nový",
+     46699
+    ],
+    [
+     "výborný",
+     43763
+    ],
+    [
+     "dobrý",
+     43274
+    ],
+    [
+     "používaný",
+     31532
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r5-t.jpg",
+    "commons": "Top view of the Canon EOS R5.jpg",
+    "autor": "Christoffer Hjeltnes Støle",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r5-f.jpg",
+    "commons": "Canon EOS R5 (cropped).jpg",
+    "autor": "Harrison Jones",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r5-b.jpg",
+    "commons": "Rear view of the Canon EOS R5.jpg",
+    "autor": "Christoffer Hjeltnes Støle",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r52",
+  "znacka": "Canon",
+  "nazev": "EOS R5 Mark II",
+  "rada": "rff",
+  "rok": 2024,
+  "stav": "",
+  "poznamka": "Vrstvený snímač, rychlejší čtení a ostření.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8.5,
+  "snimac": "full frame",
+  "mpx": 45,
+  "procesor": "DIGIC X + Accelerator",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 138.5,
+  "vyska": 101.2,
+  "hloubka": 93.5,
+  "hmotnost": 746,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 79723,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r5-mark-ii",
+   "kusu": 27,
+   "ceny": [
+    [
+     "jako nový",
+     79723
+    ],
+    [
+     "výborný",
+     82658
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r52-t.jpg",
+    "commons": "Canon EOS R5 Mark II-8782.jpg",
+    "autor": "GodeNehler",
+    "licence": "CC BY-SA 4.0",
+    "pozn": "Šikmo shora."
+   },
+   "zepredu": {
+    "soubor": "img/r52-f.jpg",
+    "commons": "Canon EOS R5 Mark II (front, no body cap).jpg",
+    "autor": "D. Benjamin Miller",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/r52-b.jpg",
+    "commons": "Canon EOS R5 Mark II (back, screen closed).jpg",
+    "autor": "D. Benjamin Miller",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "r3",
+  "znacka": "Canon",
+  "nazev": "EOS R3",
+  "rada": "rff",
+  "rok": 2021,
+  "stav": "",
+  "poznamka": "Reportážní tělo s gripem, ostří i pohledem.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8,
+  "snimac": "full frame",
+  "mpx": 24,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 150,
+  "vyska": 142.6,
+  "hloubka": 87.2,
+  "hmotnost": 1015,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 62355,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r3",
+   "kusu": 15,
+   "ceny": [
+    [
+     "jako nový",
+     81191
+    ],
+    [
+     "výborný",
+     75320
+    ],
+    [
+     "dobrý",
+     62355
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r3-t.jpg",
+    "commons": "Canon EOS R3 9 jan 2023d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r3-f.jpg",
+    "commons": "Canon EOS R3 9 jan 2023c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r3-b.jpg",
+    "commons": "Canon EOS R3 9 jan 2023e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r1",
+  "znacka": "Canon",
+  "nazev": "EOS R1",
+  "rada": "rff",
+  "rok": 2024,
+  "stav": "",
+  "poznamka": "Vlajková loď na sport.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 8,
+  "snimac": "full frame",
+  "mpx": 24,
+  "procesor": "DIGIC X + Accelerator",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 157.6,
+  "vyska": 149.5,
+  "hloubka": 87.3,
+  "hmotnost": 1115,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 140145,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r1",
+   "kusu": 2,
+   "ceny": [
+    [
+     "jako nový",
+     140879
+    ],
+    [
+     "výborný",
+     140145
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r1-t.jpg",
+    "commons": "Canon EOS R1 12 apr 2025d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zepredu": {
+    "soubor": "img/r1-f.jpg",
+    "commons": "Canon EOS R1 12 apr 2025c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   },
+   "zezadu": {
+    "soubor": "img/r1-b.jpg",
+    "commons": "Canon EOS R1 12 apr 2025e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC0"
+   }
+  }
+ },
+ {
+  "id": "r7",
+  "znacka": "Canon",
+  "nazev": "EOS R7",
+  "rada": "raps",
+  "rok": 2022,
+  "stav": "",
+  "poznamka": "Nástupce 7D Mark II. Nejvyšší RF tělo s APS-C, se stabilizací a dvěma kartami.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 7,
+  "snimac": "APS-C",
+  "mpx": 32.5,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": true,
+  "blesk": "ne",
+  "pevny_objektiv": false,
+  "sirka": 132,
+  "vyska": 90.4,
+  "hloubka": 91.7,
+  "hmotnost": 612,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 22359,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r7",
+   "kusu": 45,
+   "ceny": [
+    [
+     "jako nový",
+     25416
+    ],
+    [
+     "výborný",
+     22848
+    ],
+    [
+     "dobrý",
+     22359
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r7-t.jpg",
+    "commons": "Canon EOS R7 9 Jul 2022d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r7-f.jpg",
+    "commons": "Canon EOS R7 9 Jul 2022c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r7-b.jpg",
+    "commons": "Canon EOS R7 9 Jul 2022e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r10",
+  "znacka": "Canon",
+  "nazev": "EOS R10",
+  "rada": "raps",
+  "rok": 2022,
+  "stav": "",
+  "poznamka": "Lehčí a levnější R7 bez stabilizace a utěsnění.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 122.5,
+  "vyska": 87.8,
+  "hloubka": 83.4,
+  "hmotnost": 426,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 16365,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r10",
+   "kusu": 33,
+   "ceny": [
+    [
+     "jako nový",
+     18078
+    ],
+    [
+     "výborný",
+     16365
+    ],
+    [
+     "dobrý",
+     18078
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r10-t.jpg",
+    "commons": "Canon EOS R10 22 nov 2022c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r10-f.jpg",
+    "commons": "Canon EOS R10 22 nov 2022d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r10-b.jpg",
+    "commons": "Canon EOS R10 22 nov 2022e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r50",
+  "znacka": "Canon",
+  "nazev": "EOS R50",
+  "rada": "raps",
+  "rok": 2023,
+  "stav": "",
+  "poznamka": "Malé RF tělo pro začátek, jen jedno kolečko.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC X",
+  "hledacek": "elektronický",
+  "displej": "otočný do strany, dotykový",
+  "vyklapeni": "do strany",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.3,
+  "vyska": 85.5,
+  "hloubka": 68.8,
+  "hmotnost": 375,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 13430,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r50",
+   "kusu": 27,
+   "ceny": [
+    [
+     "jako nový",
+     14286
+    ],
+    [
+     "výborný",
+     13430
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r50-t.jpg",
+    "commons": "Canon EOS R50 2 apr 2023e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r50-f.jpg",
+    "commons": "Canon EOS R50 2 apr 2023d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r50-b.jpg",
+    "commons": "Canon EOS R50 2 apr 2023f.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "r100",
+  "znacka": "Canon",
+  "nazev": "EOS R100",
+  "rada": "raps",
+  "rok": 2023,
+  "stav": "",
+  "poznamka": "Nejlevnější RF tělo. Displej není výklopný ani dotykový.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 24,
+  "procesor": "DIGIC 8",
+  "hledacek": "elektronický",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": false,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 116.3,
+  "vyska": 85.5,
+  "hloubka": 68.8,
+  "hmotnost": 356,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 7559,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-r100",
+   "kusu": 10,
+   "ceny": [
+    [
+     "jako nový",
+     9883
+    ],
+    [
+     "výborný",
+     9638
+    ],
+    [
+     "dobrý",
+     7559
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/r100-t.jpg",
+    "commons": "Canon EOS R100 19 aug 2023d.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/r100-f.jpg",
+    "commons": "Canon EOS R100 19 aug 2023c.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/r100-b.jpg",
+    "commons": "Canon EOS R100 19 aug 2023e.jpg",
+    "autor": "昼落ち",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ },
+ {
+  "id": "d72",
+  "znacka": "Canon",
+  "nazev": "EOS 7D Mark II",
+  "rada": "dslr",
+  "rok": 2014,
+  "stav": "",
+  "poznamka": "Zrcadlovka na sport, 10 snímků za sekundu. Největší a nejtěžší APS-C tělo v tabulce.",
+  "kolecka": {
+   "cas": false,
+   "kompenzace": false,
+   "iso": "ne"
+  },
+  "stabilizace": 0,
+  "snimac": "APS-C",
+  "mpx": 20,
+  "procesor": "2× DIGIC 6",
+  "hledacek": "optický",
+  "displej": "pevný",
+  "vyklapeni": "pevný",
+  "utesneni": true,
+  "blesk": "vyskakovací",
+  "pevny_objektiv": false,
+  "sirka": 148.6,
+  "vyska": 112.4,
+  "hloubka": 78.2,
+  "hmotnost": 910,
+  "simulace": [],
+  "simulaci": 0,
+  "simulace_pozn": "",
+  "cena": 10005,
+  "cena_pozn": "",
+  "mpb": {
+   "url": "https://www.mpb.com/en-eu/product/canon-eos-7d-mark-ii",
+   "kusu": 20,
+   "ceny": [
+    [
+     "výborný",
+     13063
+    ],
+    [
+     "dobrý",
+     10005
+    ],
+    [
+     "používaný",
+     9027
+    ]
+   ]
+  },
+  "obchody": [],
+  "inzeraty": [],
+  "fotky": {
+   "shora": {
+    "soubor": "img/d72-t.jpg",
+    "commons": "WikiGrenier - Canon EOS 7D Mark II 04.jpg",
+    "autor": "Pierre-Yves Beaudouin",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zepredu": {
+    "soubor": "img/d72-f.jpg",
+    "commons": "WikiGrenier - Canon EOS 7D Mark II 01.jpg",
+    "autor": "Pierre-Yves Beaudouin",
+    "licence": "CC BY-SA 4.0"
+   },
+   "zezadu": {
+    "soubor": "img/d72-b.jpg",
+    "commons": "WikiGrenier - Canon EOS 7D Mark II 03.jpg",
+    "autor": "Pierre-Yves Beaudouin",
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ }
+]
